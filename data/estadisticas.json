@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T08:30+00:00",
+ "actualizado": "2026-12-02T08:29+00:00",
  "videos": [
   {
    "guion": "20261126-09-club-2500-millones-solo-3.json",
@@ -26,11 +26,11 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 1,
+    "Video Views": 2,
     "Shares": 0,
-    "Reach": 1,
-    "Watch Time (min)": 0.38,
-    "Avg. Watch Time (sec)": 7.72
+    "Reach": 2,
+    "Watch Time (min)": 0.42,
+    "Avg. Watch Time (sec)": 6.38
    }
   },
   {
@@ -122,11 +122,11 @@
     "Reactions": 0,
     "Comments": 0,
     "Eng. Rate": 0,
-    "Video Views": 3,
+    "Video Views": 5,
     "Shares": 0,
-    "Reach": 3,
-    "Watch Time (min)": 0.32,
-    "Avg. Watch Time (sec)": 4.94
+    "Reach": 5,
+    "Watch Time (min)": 0.48,
+    "Avg. Watch Time (sec)": 4.83
    }
   },
   {
@@ -188,7 +188,7 @@
     "Eng. Rate": 2.94,
     "Video Views": 544,
     "Shares": 0,
-    "Reach": 527,
+    "Reach": 529,
     "Watch Time (min)": 45.05,
     "Avg. Watch Time (sec)": 4.51
    }
@@ -217,12 +217,12 @@
    "tiktok": {
     "Reactions": 12,
     "Comments": 0,
-    "Eng. Rate": 3.48,
-    "Video Views": 345,
+    "Eng. Rate": 3.47,
+    "Video Views": 346,
     "Shares": 0,
-    "Reach": 344,
-    "Watch Time (min)": 27.3,
-    "Avg. Watch Time (sec)": 4.02
+    "Reach": 345,
+    "Watch Time (min)": 27.32,
+    "Avg. Watch Time (sec)": 4.01
    }
   },
   {
